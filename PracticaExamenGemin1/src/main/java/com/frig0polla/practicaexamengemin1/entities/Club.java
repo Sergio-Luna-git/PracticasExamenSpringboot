@@ -26,7 +26,7 @@ public class Club {
     @Column
     private Integer copas;
 
-    @Column
+    @Column ( unique = true )
     private String namePresidente;
 
     @OneToMany(
