@@ -1,0 +1,18 @@
+TRES TABLAS REALES LA QUE MAS TIENE 5 CAMPOS
+se pediran unas cositas
+4 consultas (6PUNTOS)
+y 2 cruds (crear y actualizar) (insert y update 2 puntos)
+relaciones (2puntos)
+
+tablas intermedias es sorpresa
+Nada embebido (NO ATRIBUTOS EN ENLACES DE TABLAS RELACIONADAS`)
+
+group, having count, union
+
+HAVING COUNT ->
+    select count(field)
+    from ...
+    where ...
+    group by field
+    HAVING COUNT (field)  > 3 -> muestra solo los field mayores que 3
+
