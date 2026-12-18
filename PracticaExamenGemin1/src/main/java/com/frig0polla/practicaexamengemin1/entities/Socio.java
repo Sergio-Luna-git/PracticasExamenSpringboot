@@ -25,6 +25,10 @@ public class Socio {
             foreignKey = @ForeignKey( name = "FK_SOCIO_CLUB"))
     private Club club;
 
-    @ManyToOne
+    @ManyToOne( cascade = CascadeType.PERSIST)
+    @JoinColumn(
+            name = "elClub",
+            foreignKey = @ForeignKey( name = "FK_SOCIOS_CLUB"))
+    private Club elClub;
 
 }
