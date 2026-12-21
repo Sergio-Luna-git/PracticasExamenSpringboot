@@ -4,8 +4,6 @@ import jakarta.persistence.*;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-
-import java.lang.classfile.FieldElement;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -21,7 +19,7 @@ public class Socio {
     private String nombre;
 
     @Column
-    private Boolean activo;
+    private Boolean activo = true;
 
     @OneToOne( cascade = CascadeType.ALL )
     @JoinColumn(

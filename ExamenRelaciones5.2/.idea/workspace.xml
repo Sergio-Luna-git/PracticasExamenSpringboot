@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="06039bb9-42e0-4570-9c3b-17e05b5210a6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones/src/main/java/com/example/examenrelaciones/entities/Centro.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones/src/main/java/com/example/examenrelaciones/entities/Especialista.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones/src/main/java/com/example/examenrelaciones/entities/Protocolo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones2/src/main/java/com/example/examenrelaciones2/entities/Hospital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones2/src/main/java/com/example/examenrelaciones2/entities/Medico.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones2/src/main/java/com/example/examenrelaciones2/entities/Turno.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones3/src/main/java/com/example/examenrelaciones3/entities/Desarrollador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones3/src/main/java/com/example/examenrelaciones3/entities/Etiqueta.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones3/src/main/java/com/example/examenrelaciones3/entities/Proyecto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones4/src/main/java/com/example/examenrelaciones4/entities/Departamento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones4/src/main/java/com/example/examenrelaciones4/entities/Profesor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRelaciones4/src/main/java/com/example/examenrelaciones4/entities/Universidad.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRlaciones1/src/main/java/com/example/examenrlaciones1/entities/Equipo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRlaciones1/src/main/java/com/example/examenrlaciones1/entities/Jugador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRlaciones1/src/main/java/com/example/examenrlaciones1/entities/Perfil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ExamenRlaciones1/src/main/java/com/example/examenrlaciones1/entities/Torneo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/repositories/Consultas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/repositories/EventRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/repositories/SocioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/services/CrudEvento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/services/CrudSocio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/resources/import.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/PracticaExamenGemin1Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/PracticaExamenGemin1Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/entities/Socio.java" beforeDir="false" afterPath="$PROJECT_DIR$/../PracticaExamenGemin1/src/main/java/com/frig0polla/practicaexamengemin1/entities/Socio.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.534204681526406E-16" />
+      <entry key="MS500" value="8.53690058994505E-4" />
+      <entry key="S2" value="0.17093266197462958" />
+      <entry key="S5" value="0.49332147622360356" />
+      <entry key="S10" value="0.7023684761032514" />
+      <entry key="S30" value="0.8889042931816965" />
+      <entry key="S60" value="0.942817210906598" />
+      <entry key="M2" value="0.9709877501321003" />
+      <entry key="M5" value="0.9882925017986031" />
+      <entry key="M10" value="0.9941290166767104" />
+      <entry key="M15" value="0.9960821712629381" />
+      <entry key="M30" value="0.9980391631909732" />
+      <entry key="H1" value="0.9990191005135853" />
+      <entry key="H2" value="0.9995094299272945" />
+      <entry key="H4" value="0.9997546848738917" />
+      <entry key="D1" value="0.9999591099658893" />
+      <entry key="W1" value="0.9999941584641859" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NnHorAl76vgLZd3jIHIFZDOr0U" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="ExamenRelaciones5-2" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.examenrelaciones52.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="06039bb9-42e0-4570-9c3b-17e05b5210a6" name="Changes" comment="" />
+      <created>1797876089169</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797876089169</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
